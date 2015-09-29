@@ -1,4 +1,4 @@
-# Welcome to the class01-idehara wiki!
+# Welcome to （チーム名）
 
 # メンバー
 * 29988777 多摩大郎
