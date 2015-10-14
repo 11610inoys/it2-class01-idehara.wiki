@@ -1,8 +1,8 @@
 # Welcome to （チーム名） 11610inoys
-1 ogawa5065
+1 21511065 ogawa5065
  
 メンバー
-2 tama5022
-3 tama5164
-4 seki5174
-5 nagata5232
+2 21511022 tama5022
+3 21511164 tama5164
+4 21511174 seki5174 
+5 21511232 nagata5232
